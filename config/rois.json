@@ -1,0 +1,899 @@
+{
+  "rois": {
+    "aba_esgoto_esgotosissimos": {
+      "imagem": "templates/telas/aba_esgoto_esgotosissimos.png",
+      "margem": 20,
+      "template": "templates/telas/aba_esgoto_esgotosissimos.png",
+      "x1": 380,
+      "x2": 582,
+      "y1": 311,
+      "y2": 390
+    },
+    "aba_esgoto_grou": {
+      "imagem": "templates/telas/aba_esgoto_grou.png",
+      "margem": 20,
+      "template": "templates/telas/aba_esgoto_grou.png",
+      "x1": 390,
+      "x2": 568,
+      "y1": 306,
+      "y2": 392
+    },
+    "aba_esgoto_kodiak": {
+      "imagem": "templates/telas/aba_esgoto_kodiak.png",
+      "margem": 20,
+      "template": "templates/telas/aba_esgoto_kodiak.png",
+      "x1": 366,
+      "x2": 592,
+      "y1": 296,
+      "y2": 390
+    },
+    "aba_esgoto_louva_deus": {
+      "imagem": "templates/telas/aba_esgoto_louva_deus.png",
+      "margem": 20,
+      "template": "templates/telas/aba_esgoto_louva_deus.png",
+      "x1": 191,
+      "x2": 532,
+      "y1": 339,
+      "y2": 438
+    },
+    "aba_esgoto_normal": {
+      "imagem": "templates/telas/aba_esgoto_normal.png",
+      "margem": 20,
+      "template": "templates/telas/aba_esgoto_normal.png",
+      "x1": 203,
+      "x2": 527,
+      "y1": 337,
+      "y2": 438
+    },
+    "aba_esgoto_serpente_grifo": {
+      "imagem": "templates/telas/aba_esgoto_serpente_grifo.png",
+      "margem": 20,
+      "template": "templates/telas/aba_esgoto_serpente_grifo.png",
+      "x1": 138,
+      "x2": 596,
+      "y1": 349,
+      "y2": 431
+    },
+    "aba_eventos_clubes": {
+      "imagem": "templates/botoes/aba_eventos_clubes.png",
+      "margem": 3,
+      "template": "templates/botoes/aba_eventos_clubes.png",
+      "x1": 427,
+      "x2": 683,
+      "y1": 1180,
+      "y2": 1246
+    },
+    "aba_mecha_chefes": {
+      "imagem": "templates/botoes/aba_mecha_chefes.png",
+      "margem": 5,
+      "template": "templates/botoes/aba_mecha_chefes.png",
+      "x1": 455,
+      "x2": 665,
+      "y1": 1180,
+      "y2": 1245
+    },
+    "aba_mecha_locais": {
+      "imagem": "templates/botoes/aba_mecha_locais.png",
+      "margem": 5,
+      "template": "templates/botoes/aba_mecha_locais.png",
+      "x1": 145,
+      "x2": 355,
+      "y1": 1180,
+      "y2": 1245
+    },
+    "ancora_arena": {
+      "imagem": "templates/telas/ancora_arena.png",
+      "margem": 5,
+      "template": "templates/telas/ancora_arena.png",
+      "x1": 248,
+      "x2": 472,
+      "y1": 292,
+      "y2": 382
+    },
+    "ancora_boss_bloqueado": {
+      "imagem": "templates/telas/ancora_boss_bloqueado.png",
+      "margem": 14,
+      "template": "templates/telas/ancora_boss_bloqueado.png",
+      "x1": 181,
+      "x2": 599,
+      "y1": 1181,
+      "y2": 1254
+    },
+    "ancora_campanha": {
+      "imagem": "templates/telas/ancora_campanha.png",
+      "margem": 5,
+      "template": "templates/telas/ancora_campanha.png",
+      "x1": 166,
+      "x2": 394,
+      "y1": 1008,
+      "y2": 1093
+    },
+    "ancora_chefe_detalhe": {
+      "imagem": "templates/telas/ancora_chefe_detalhe.png",
+      "margem": 3,
+      "template": "templates/telas/ancora_chefe_detalhe.png",
+      "x1": 247,
+      "x2": 473,
+      "y1": 695,
+      "y2": 733
+    },
+    "ancora_derrota_1": {
+      "imagem": "templates/telas/ancora_derrota.png",
+      "margem": 0,
+      "template": "templates/telas/ancora_derrota.png",
+      "x1": 222,
+      "x2": 496,
+      "y1": 582,
+      "y2": 673
+    },
+    "ancora_derrota_2": {
+      "imagem": "templates/telas/ancora_derrota_2.png",
+      "margem": 0,
+      "template": "templates/telas/ancora_derrota_2.png",
+      "x1": 239,
+      "x2": 486,
+      "y1": 584,
+      "y2": 671
+    },
+    "ancora_derrota_3": {
+      "imagem": "templates/telas/ancora_derrota_3.png",
+      "margem": 0,
+      "template": "templates/telas/ancora_derrota_3.png",
+      "x1": 220,
+      "x2": 498,
+      "y1": 579,
+      "y2": 678
+    },
+    "ancora_dificuldade_hard": {
+      "imagem": "templates/telas/ancora_dificuldade_hard.png",
+      "margem": 5,
+      "template": "templates/telas/ancora_dificuldade_hard.png",
+      "x1": 233,
+      "x2": 487,
+      "y1": 201,
+      "y2": 292
+    },
+    "ancora_esgoto": {
+      "imagem": "templates/telas/ancora_esgoto.png",
+      "margem": 24,
+      "template": "templates/telas/ancora_esgoto.png",
+      "x1": 265,
+      "x2": 495,
+      "y1": 266,
+      "y2": 336
+    },
+    "ancora_eventos_clube": {
+      "imagem": "templates/telas/ancora_eventos_clube.png",
+      "margem": 3,
+      "template": "templates/telas/ancora_eventos_clube.png",
+      "x1": 147,
+      "x2": 573,
+      "y1": 442,
+      "y2": 508
+    },
+    "ancora_hard_ativo": {
+      "imagem": "templates/telas/ancora_hard_ativo.png",
+      "margem": 4,
+      "template": "templates/telas/ancora_hard_ativo.png",
+      "x1": 252,
+      "x2": 478,
+      "y1": 230,
+      "y2": 276
+    },
+    "ancora_hard_concluido": {
+      "imagem": "templates/telas/ancora_hard_concluido.png",
+      "margem": 8,
+      "template": "templates/telas/ancora_hard_concluido.png",
+      "x1": 227,
+      "x2": 498,
+      "y1": 392,
+      "y2": 503
+    },
+    "ancora_mecha_chefes": {
+      "imagem": "templates/telas/ancora_mecha_chefes.png",
+      "margem": 5,
+      "template": "templates/telas/ancora_mecha_chefes.png",
+      "x1": 140,
+      "x2": 590,
+      "y1": 380,
+      "y2": 438
+    },
+    "ancora_mecha_locais": {
+      "imagem": "templates/telas/ancora_mecha_locais.png",
+      "margem": 5,
+      "template": "templates/telas/ancora_mecha_locais.png",
+      "x1": 140,
+      "x2": 590,
+      "y1": 380,
+      "y2": 438
+    },
+    "ancora_meu_clube": {
+      "imagem": "templates/telas/ancora_meu_clube.png",
+      "margem": 3,
+      "template": "templates/telas/ancora_meu_clube.png",
+      "x1": 142,
+      "x2": 568,
+      "y1": 452,
+      "y2": 548
+    },
+    "ancora_resumo_chefe": {
+      "imagem": "templates/telas/ancora_resumo_chefe.png",
+      "margem": 3,
+      "template": "templates/telas/ancora_resumo_chefe.png",
+      "x1": 142,
+      "x2": 688,
+      "y1": 347,
+      "y2": 423
+    },
+    "ancora_selecao_chefoes": {
+      "imagem": "templates/telas/ancora_selecao_chefoes.png",
+      "margem": 16,
+      "template": "templates/telas/ancora_selecao_chefoes.png",
+      "x1": 89,
+      "x2": 631,
+      "y1": 452,
+      "y2": 518
+    },
+    "ancora_vitoria_1": {
+      "imagem": "templates/telas/ancora_vitoria.png",
+      "margem": 30,
+      "template": "templates/telas/ancora_vitoria.png",
+      "x1": 191,
+      "x2": 536,
+      "y1": 579,
+      "y2": 661
+    },
+    "ancora_vitoria_2": {
+      "imagem": "templates/telas/ancora_vitoria_2.png",
+      "margem": 30,
+      "template": "templates/telas/ancora_vitoria_2.png",
+      "x1": 241,
+      "x2": 488,
+      "y1": 567,
+      "y2": 668
+    },
+    "ancora_vitoria_3": {
+      "imagem": "templates/telas/ancora_vitoria_3.png",
+      "margem": 30,
+      "template": "templates/telas/ancora_vitoria_3.png",
+      "x1": 227,
+      "x2": 496,
+      "y1": 570,
+      "y2": 671
+    },
+    "btn_ataque_gratis": {
+      "imagem": "templates/botoes/btn_ataque_gratis.png",
+      "margem": 3,
+      "template": "templates/botoes/btn_ataque_gratis.png",
+      "x1": 142,
+      "x2": 688,
+      "y1": 1175,
+      "y2": 1251
+    },
+    "btn_atualizar_chefes": {
+      "imagem": "templates/botoes/btn_atualizar_chefes.png",
+      "margem": 3,
+      "template": "templates/botoes/btn_atualizar_chefes.png",
+      "x1": 606,
+      "x2": 670,
+      "y1": 1061,
+      "y2": 1133
+    },
+    "btn_bater_chefe": {
+      "imagem": "templates/botoes/btn_bater_chefe.png",
+      "margem": 2,
+      "template": "templates/botoes/btn_bater_chefe.png",
+      "x1": 590,
+      "x2": 700,
+      "y1": 560,
+      "y2": 720,
+      "threshold": 0.87
+    },
+    "btn_bater_chefe_rd": {
+      "imagem": "templates/botoes/btn_bater_chefe_rd.png",
+      "margem": 2,
+      "template": "templates/botoes/btn_bater_chefe_rd.png",
+      "x1": 590,
+      "x2": 700,
+      "y1": 560,
+      "y2": 720,
+      "threshold": 0.87
+    },
+    "btn_cancelar_compra": {
+      "imagem": "templates/botoes/btn_cancelar_compra.png",
+      "margem": 0,
+      "template": "templates/botoes/btn_cancelar_compra.png",
+      "x1": 30,
+      "x2": 240,
+      "y1": 1120,
+      "y2": 1190
+    },
+    "btn_cancelar_compra_bilhetes": {
+      "imagem": "templates/botoes/btn_cancelar_compra_bilhetes.png",
+      "margem": 5,
+      "template": "templates/botoes/btn_cancelar_compra_bilhetes.png",
+      "x1": 55,
+      "x2": 305,
+      "y1": 1115,
+      "y2": 1215
+    },
+    "btn_cancelar_sair": {
+      "imagem": "templates/botoes/btn_cancelar_sair.png",
+      "margem": 30,
+      "template": "templates/botoes/btn_cancelar_sair.png",
+      "x1": 60,
+      "x2": 340,
+      "y1": 1100,
+      "y2": 1260
+    },
+    "btn_chefes_max_cancelar": {
+      "imagem": "templates/botoes/btn_chefes_max_cancelar.png",
+      "margem": 2,
+      "template": "templates/botoes/btn_chefes_max_cancelar.png",
+      "x1": 26,
+      "x2": 326,
+      "y1": 1182,
+      "y2": 1240
+    },
+    "btn_chefes_max_continuar": {
+      "imagem": "templates/botoes/btn_chefes_max_continuar.png",
+      "margem": 2,
+      "template": "templates/botoes/btn_chefes_max_continuar.png",
+      "x1": 366,
+      "x2": 685,
+      "y1": 1182,
+      "y2": 1240
+    },
+    "btn_coleta_afk": {
+      "imagem": "templates/botoes/btn_coleta_afk.png",
+      "margem": 30,
+      "template": "templates/botoes/btn_coleta_afk.png",
+      "x1": 468,
+      "x2": 677,
+      "y1": 908,
+      "y2": 1000
+    },
+    "btn_coleta_label": {
+      "imagem": "templates/botoes/btn_coleta_label.png",
+      "margem": 30,
+      "template": "templates/botoes/btn_coleta_label.png",
+      "threshold": 0.82,
+      "x1": 468,
+      "x2": 680,
+      "y1": 910,
+      "y2": 987
+    },
+    "btn_coleta_loja": {
+      "imagem": "templates/botoes/btn_coleta_loja.png",
+      "margem": 30,
+      "template": "templates/botoes/btn_coleta_loja.png",
+      "x1": 503,
+      "x2": 647,
+      "y1": 915,
+      "y2": 992
+    },
+    "btn_coleta_rapida": {
+      "imagem": "templates/botoes/btn_coleta_rapida.png",
+      "margem": 30,
+      "template": "templates/botoes/btn_coleta_rapida.png",
+      "x1": 468,
+      "x2": 683,
+      "y1": 909,
+      "y2": 1044
+    },
+    "btn_coletar_loja": {
+      "imagem": "templates/botoes/btn_coletar_loja.png",
+      "margem": 30,
+      "template": "templates/botoes/btn_coletar_loja.png",
+      "x1": 500,
+      "x2": 649,
+      "y1": 908,
+      "y2": 995
+    },
+    "btn_coletar_recompensa": {
+      "imagem": "templates/telas/btn_coletar_recompensa.png",
+      "margem": 8,
+      "template": "templates/telas/btn_coletar_recompensa.png",
+      "x1": 242,
+      "x2": 483,
+      "y1": 1140,
+      "y2": 1213
+    },
+    "btn_coletar_recompensa_hard": {
+      "imagem": "templates/telas/btn_coletar_recompensa_hard.png",
+      "margem": 8,
+      "template": "templates/telas/btn_coletar_recompensa_hard.png",
+      "x1": 544,
+      "x2": 656,
+      "y1": 910,
+      "y2": 1010
+    },
+    "btn_coletar_recompensas_chefe": {
+      "imagem": "templates/botoes/btn_coletar_recompensas_chefe.png",
+      "margem": 3,
+      "template": "templates/botoes/btn_coletar_recompensas_chefe.png",
+      "x1": 142,
+      "x2": 688,
+      "y1": 1173,
+      "y2": 1249
+    },
+    "btn_coletar_resumo": {
+      "imagem": "templates/botoes/btn_coletar_resumo.png",
+      "margem": 3,
+      "template": "templates/botoes/btn_coletar_resumo.png",
+      "x1": 142,
+      "x2": 688,
+      "y1": 1173,
+      "y2": 1247
+    },
+    "btn_continuar": {
+      "imagem": "templates/botoes/btn_continuar.png",
+      "margem": 0,
+      "template": "templates/botoes/btn_continuar.png",
+      "x1": 308,
+      "x2": 589,
+      "y1": 1165,
+      "y2": 1259
+    },
+    "btn_continuar_mecha": {
+      "imagem": "templates/botoes/btn_continuar_mecha.png",
+      "margem": 5,
+      "template": "templates/botoes/btn_continuar_mecha.png",
+      "x1": 40,
+      "x2": 690,
+      "y1": 1173,
+      "y2": 1247
+    },
+    "btn_continuar_spawn": {
+      "imagem": "templates/botoes/btn_continuar_spawn.png",
+      "margem": 3,
+      "template": "templates/botoes/btn_continuar_spawn.png",
+      "x1": 47,
+      "x2": 683,
+      "y1": 1152,
+      "y2": 1220
+    },
+    "btn_de_novo": {
+      "imagem": "templates/botoes/btn_de_novo.png",
+      "margem": 5,
+      "template": "templates/botoes/btn_de_novo.png",
+      "x1": 513,
+      "x2": 706,
+      "y1": 1192,
+      "y2": 1280
+    },
+    "btn_equipe_slot": {
+      "imagem": "templates/botoes/btn_equipe_slot.png",
+      "margem": 2,
+      "template": "templates/botoes/btn_equipe_slot.png",
+      "x1": 144,
+      "x2": 238,
+      "y1": 1168,
+      "y2": 1212
+    },
+    "btn_expansao": {
+      "imagem": "templates/botoes/btn_expansao.png",
+      "margem": 30,
+      "template": "templates/botoes/btn_expansao.png",
+      "x1": 3,
+      "x2": 127,
+      "y1": 286,
+      "y2": 369
+    },
+    "btn_home_vitoria": {
+      "imagem": "templates/botoes/btn_home_vitoria.png",
+      "margem": 30,
+      "template": "templates/botoes/btn_home_vitoria.png",
+      "x1": 22,
+      "x2": 209,
+      "y1": 1149,
+      "y2": 1279
+    },
+    "btn_inicio": {
+      "imagem": "templates/botoes/btn_inicio.png",
+      "margem": 5,
+      "template": "templates/botoes/btn_inicio.png",
+      "x1": 14,
+      "x2": 192,
+      "y1": 1188,
+      "y2": 1280
+    },
+    "btn_ir_ao_evento": {
+      "imagem": "templates/botoes/btn_ir_ao_evento.png",
+      "margem": 5,
+      "template": "templates/botoes/btn_ir_ao_evento.png",
+      "x1": 85,
+      "x2": 635,
+      "y1": 1015,
+      "y2": 1085
+    },
+    "btn_lutar": {
+      "imagem": "templates/botoes/btn_lutar.png",
+      "margem": 0,
+      "template": "templates/botoes/btn_lutar.png",
+      "x1": 355,
+      "x2": 674,
+      "y1": 758,
+      "y2": 821
+    },
+    "btn_lutar_arena": {
+      "imagem": "templates/botoes/btn_lutar_arena.png",
+      "margem": 0,
+      "template": "templates/botoes/btn_lutar_arena.png",
+      "x1": 532,
+      "x2": 676,
+      "y1": 1155,
+      "y2": 1280
+    },
+    "btn_lutar_campanha": {
+      "imagem": "templates/botoes/btn_lutar_campanha.png",
+      "margem": 5,
+      "template": "templates/botoes/btn_lutar_campanha.png",
+      "x1": 558,
+      "x2": 671,
+      "y1": 1158,
+      "y2": 1273
+    },
+    "btn_lutar_chefao": {
+      "imagem": "templates/telas/btn_lutar_chefao.png",
+      "margem": 14,
+      "template": "templates/telas/btn_lutar_chefao.png",
+      "x1": 186,
+      "x2": 574,
+      "y1": 1176,
+      "y2": 1264
+    },
+    "btn_lutar_desabilitado": {
+      "imagem": "templates/telas/btn_lutar_desabilitado.png",
+      "margem": 10,
+      "template": "templates/telas/btn_lutar_desabilitado.png",
+      "x1": 260,
+      "x2": 520,
+      "y1": 1195,
+      "y2": 1275
+    },
+    "btn_lutar_hard": {
+      "imagem": "templates/botoes/btn_lutar_hard.png",
+      "margem": 5,
+      "template": "templates/botoes/btn_lutar_hard.png",
+      "x1": 358,
+      "x2": 586,
+      "y1": 1172,
+      "y2": 1276
+    },
+    "btn_lutar_hard_equipe": {
+      "imagem": "templates/telas/btn_lutar_hard_equipe.png",
+      "margem": 12,
+      "template": "templates/telas/btn_lutar_hard_equipe.png",
+      "x1": 386,
+      "x2": 710,
+      "y1": 1178,
+      "y2": 1280
+    },
+    "btn_lutar_iniciar": {
+      "imagem": "templates/botoes/btn_lutar_iniciar.png",
+      "margem": 0,
+      "template": "templates/botoes/btn_lutar_iniciar.png",
+      "x1": 258,
+      "x2": 499,
+      "y1": 1178,
+      "y2": 1245
+    },
+    "btn_lutar_mecha": {
+      "imagem": "templates/botoes/btn_lutar_mecha.png",
+      "margem": 5,
+      "template": "templates/botoes/btn_lutar_mecha.png",
+      "x1": 227,
+      "x2": 559,
+      "y1": 1019,
+      "y2": 1087
+    },
+    "btn_lutar_oponente_pvp": {
+      "imagem": "templates/botoes/btn_lutar_oponente_pvp.png",
+      "margem": 0,
+      "template": "templates/botoes/btn_lutar_oponente_pvp.png",
+      "x1": 536,
+      "x2": 659,
+      "y1": 687,
+      "y2": 800
+    },
+    "btn_lutar_time": {
+      "imagem": "templates/botoes/btn_lutar_time.png",
+      "margem": 0,
+      "template": "templates/botoes/btn_lutar_time.png",
+      "x1": 262,
+      "x2": 693,
+      "y1": 1171,
+      "y2": 1261
+    },
+    "btn_mecha_5x_off": {
+      "imagem": "templates/botoes/btn_mecha_5x_off.png",
+      "margem": 2,
+      "template": "templates/botoes/btn_mecha_5x_off.png",
+      "x1": 50,
+      "x2": 204,
+      "y1": 1056,
+      "y2": 1114
+    },
+    "btn_mecha_5x_on": {
+      "imagem": "templates/botoes/btn_mecha_5x_on.png",
+      "margem": 2,
+      "template": "templates/botoes/btn_mecha_5x_on.png",
+      "x1": 50,
+      "x2": 204,
+      "y1": 1056,
+      "y2": 1114
+    },
+    "btn_metas": {
+      "imagem": "templates/botoes/btn_metas.png",
+      "margem": 30,
+      "template": "templates/botoes/btn_metas.png",
+      "x1": 10,
+      "x2": 145,
+      "y1": 138,
+      "y2": 293
+    },
+    "btn_modo_campanha": {
+      "imagem": "templates/telas/btn_modo_campanha.png",
+      "template": "templates/telas/btn_modo_campanha.png",
+      "x1": 510,
+      "x2": 720,
+      "y1": 1002,
+      "y2": 1158
+    },
+    "btn_modo_hard": {
+      "imagem": "templates/botoes/btn_modo_hard.png",
+      "margem": 5,
+      "template": "templates/botoes/btn_modo_hard.png",
+      "threshold": 0.82,
+      "x1": 23,
+      "x2": 229,
+      "y1": 851,
+      "y2": 1031
+    },
+    "btn_produzir_label": {
+      "imagem": "templates/botoes/btn_produzir_label.png",
+      "margem": 30,
+      "template": "templates/botoes/btn_produzir_label.png",
+      "threshold": 0.82,
+      "x1": 468,
+      "x2": 683,
+      "y1": 909,
+      "y2": 987
+    },
+    "btn_prox_loja_ouro": {
+      "imagem": "templates/botoes/btn_prox_loja_ouro.png",
+      "margem": 30,
+      "template": "templates/botoes/btn_prox_loja_ouro.png",
+      "x1": 593,
+      "x2": 720,
+      "y1": 748,
+      "y2": 880
+    },
+    "btn_prox_loja_plat": {
+      "imagem": "templates/botoes/btn_prox_loja_plat.png",
+      "margem": 30,
+      "template": "templates/botoes/btn_prox_loja_plat.png",
+      "x1": 0,
+      "x2": 123,
+      "y1": 761,
+      "y2": 875
+    },
+    "btn_pular_luta": {
+      "imagem": "templates/botoes/btn_pular_luta.png",
+      "margem": 30,
+      "template": "templates/botoes/btn_pular_luta.png",
+      "x1": 568,
+      "x2": 668,
+      "y1": 1074,
+      "y2": 1177
+    },
+    "btn_voltar": {
+      "imagem": "templates/botoes/btn_voltar.png",
+      "margem": 30,
+      "template": "templates/botoes/btn_voltar.png",
+      "x1": 0,
+      "x2": 143,
+      "y1": 1113,
+      "y2": 1251
+    },
+    "btn_voltar_geral": {
+      "imagem": "templates/botoes/btn_voltar_geral.png",
+      "margem": 5,
+      "template": "templates/botoes/btn_voltar_geral.png",
+      "x1": 12,
+      "x2": 160,
+      "y1": 1174,
+      "y2": 1280
+    },
+    "chefe_achado_por": {
+      "imagem": "templates/botoes/chefe_achado_por.png",
+      "margem": 2,
+      "template": "templates/botoes/chefe_achado_por.png",
+      "x1": 463,
+      "x2": 603,
+      "y1": 720,
+      "y2": 750
+    },
+    "chefe_achado_por_rd": {
+      "imagem": "templates/botoes/chefe_achado_por_rd.png",
+      "margem": 2,
+      "template": "templates/botoes/chefe_achado_por_rd.png",
+      "x1": 400,
+      "x2": 700,
+      "y1": 690,
+      "y2": 800
+    },
+    "chefe_achado_por_topo": {
+      "imagem": "templates/botoes/chefe_achado_por.png",
+      "margem": 2,
+      "template": "templates/botoes/chefe_achado_por.png",
+      "threshold": 0.87,
+      "x1": 400,
+      "x2": 700,
+      "y1": 890,
+      "y2": 1015
+    },
+    "chefe_ranking_vazio": {
+      "imagem": "templates/telas/chefe_ranking_vazio.png",
+      "margem": 3,
+      "template": "templates/telas/chefe_ranking_vazio.png",
+      "x1": 162,
+      "x2": 563,
+      "y1": 879,
+      "y2": 940
+    },
+    "contador_bilhetes_arena": {
+      "imagem": "templates/telas/contador_bilhetes_arena.png",
+      "margem": 5,
+      "template": "templates/telas/contador_bilhetes_arena.png",
+      "x1": 505,
+      "x2": 589,
+      "y1": 575,
+      "y2": 621
+    },
+    "home_barra": {
+      "imagem": "templates/botoes/home_barra.png",
+      "margem": 0,
+      "template": "templates/botoes/home_barra.png",
+      "x1": 0,
+      "x2": 720,
+      "y1": 1170,
+      "y2": 1280
+    },
+    "modo_arena": {
+      "imagem": "templates/botoes/modo_arena.png",
+      "margem": 0,
+      "template": "templates/botoes/modo_arena.png",
+      "x1": 64,
+      "x2": 208,
+      "y1": 963,
+      "y2": 1038
+    },
+    "modo_campanha": {
+      "imagem": "templates/botoes/modo_campanha.png",
+      "margem": 0,
+      "template": "templates/botoes/modo_campanha.png",
+      "x1": 474,
+      "x2": 692,
+      "y1": 951,
+      "y2": 1045
+    },
+    "modo_campanha_hard": {
+      "imagem": "templates/telas/modo_campanha_hard.png",
+      "margem": 12,
+      "template": "templates/telas/modo_campanha_hard.png",
+      "x1": 480,
+      "x2": 676,
+      "y1": 970,
+      "y2": 1028
+    },
+    "modo_esgoto": {
+      "imagem": "templates/botoes/modo_esgoto.png",
+      "margem": 0,
+      "template": "templates/botoes/modo_esgoto.png",
+      "x1": 282,
+      "x2": 438,
+      "y1": 961,
+      "y2": 1040
+    },
+    "modo_hard": {
+      "imagem": "templates/telas/modo_hard.png",
+      "template": "templates/telas/modo_hard.png",
+      "x1": 481,
+      "x2": 685,
+      "y1": 961,
+      "y2": 1043
+    },
+    "nav_club": {
+      "imagem": "templates/botoes/nav_club.png",
+      "margem": 30,
+      "template": "templates/botoes/nav_club.png",
+      "x1": 294,
+      "x2": 426,
+      "y1": 1117,
+      "y2": 1235
+    },
+    "nav_events": {
+      "imagem": "templates/botoes/nav_events.png",
+      "margem": 30,
+      "template": "templates/botoes/nav_events.png",
+      "x1": 160,
+      "x2": 292,
+      "y1": 1124,
+      "y2": 1249
+    },
+    "nav_fighters": {
+      "imagem": "templates/botoes/nav_fighters.png",
+      "margem": 30,
+      "template": "templates/botoes/nav_fighters.png",
+      "x1": 443,
+      "x2": 548,
+      "y1": 1129,
+      "y2": 1242
+    },
+    "nav_hub": {
+      "imagem": "templates/botoes/nav_hub.png",
+      "margem": 30,
+      "template": "templates/botoes/nav_hub.png",
+      "x1": 0,
+      "x2": 144,
+      "y1": 1080,
+      "y2": 1280
+    },
+    "nav_lutar": {
+      "imagem": "templates/botoes/nav_lutar.png",
+      "margem": 30,
+      "template": "templates/botoes/nav_lutar.png",
+      "x1": 572,
+      "x2": 695,
+      "y1": 1119,
+      "y2": 1237
+    },
+    "popup_chefe_encontrado": {
+      "imagem": "templates/telas/popup_chefe_encontrado.png",
+      "margem": 3,
+      "template": "templates/telas/popup_chefe_encontrado.png",
+      "x1": 67,
+      "x2": 653,
+      "y1": 849,
+      "y2": 913
+    },
+    "popup_chefes_max": {
+      "imagem": "templates/telas/popup_chefes_max.png",
+      "margem": 2,
+      "template": "templates/telas/popup_chefes_max.png",
+      "x1": 60,
+      "x2": 660,
+      "y1": 828,
+      "y2": 882
+    },
+    "popup_compra_bilhetes": {
+      "imagem": "templates/botoes/popup_compra_bilhetes.png",
+      "margem": 0,
+      "template": "templates/botoes/popup_compra_bilhetes.png",
+      "x1": 168,
+      "x2": 552,
+      "y1": 830,
+      "y2": 882
+    },
+    "popup_level_up": {
+      "imagem": "templates/telas/popup_level_up.png",
+      "margem": 6,
+      "template": "templates/telas/popup_level_up.png",
+      "x1": 279,
+      "x2": 451,
+      "y1": 489,
+      "y2": 541
+    },
+    "popup_chefe_derrotado": {
+      "imagem": "templates/telas/popup_chefe_derrotado.png",
+      "template": "templates/telas/popup_chefe_derrotado.png",
+      "x1": 60,
+      "y1": 930,
+      "x2": 660,
+      "y2": 1140,
+      "margem": 10
+    }
+  }
+}

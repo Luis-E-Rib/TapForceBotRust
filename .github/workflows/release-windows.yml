@@ -1,0 +1,61 @@
+name: release-windows
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-windows:
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install Rust
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Build release
+        run: cargo build --release
+
+      - name: Package standalone
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = "Stop"
+          $pkg = "dist/TapForceBotRust"
+          New-Item -ItemType Directory -Force -Path "$pkg/config" | Out-Null
+
+          Copy-Item "target/release/TapForceBotRust.exe" "$pkg/"
+          Copy-Item -Recurse "templates" "$pkg/templates"
+          Copy-Item "config/rois.json" "$pkg/config/rois.json"
+          Copy-Item "config/mecha.example.json" "$pkg/config/mecha.json"
+
+          # Inclui modelos .rten do ocrs somente se existirem no repositorio.
+          Get-ChildItem -Path . -Recurse -Filter *.rten -File -ErrorAction SilentlyContinue |
+            Where-Object {
+              $_.FullName -notmatch '\\target\\' -and $_.FullName -notmatch '\\dist\\'
+            } |
+            ForEach-Object {
+              $dest = Join-Path "$pkg/models" $_.Name
+              New-Item -ItemType Directory -Force -Path (Split-Path $dest) | Out-Null
+              Copy-Item $_.FullName $dest
+            }
+
+          Compress-Archive -Path "$pkg/*" -DestinationPath "dist/TapForceBotRust-windows.zip" -Force
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: TapForceBotRust-windows
+          path: dist/TapForceBotRust-windows.zip
+
+      - name: Publish GitHub Release
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: dist/TapForceBotRust-windows.zip
